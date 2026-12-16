@@ -1,0 +1,17 @@
+
+.env
+.env.*
+!.env.example
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+nova.db
+*.db
+*.sqlite
+*.sqlite3
+
+.DS_Store
+

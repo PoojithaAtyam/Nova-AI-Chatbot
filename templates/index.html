@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h2>✦ NOVA</h2>
+            <button id="new-chat">+ New Chat</button>
+            <h3>Recent Chats</h3>
+            <div id="conversation-list"></div>
+            <div class="sidebar-bottom">Your AI Assistant</div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <h3>Nova AI</h3>
+                <span>● Online</span>
+            </header>
+
+            <section id="chat-area" class="chat-area">
+                <div class="welcome" id="welcome">
+                    <div class="logo">✦</div>
+                    <h1>Hey, I'm Nova.</h1>
+                    <p>Your personal AI assistant. What can I help you with today?</p>
+                    <div class="suggestions">
+                        <button class="suggestion">Explain something to me</button>
+                        <button class="suggestion">Help me write something</button>
+                        <button class="suggestion">Generate creative ideas</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="composer">
+                <div class="upload-row">
+                    <input type="file" id="file-input" hidden>
+                    <button id="upload-btn">＋ Attach file</button>
+                    <span id="file-name"></span>
+                </div>
+                <div class="input-row">
+                    <button id="voice-btn" title="Voice input">🎙</button>
+                    <textarea id="message-input" placeholder="Message Nova..." rows="1"></textarea>
+                    <button id="send-btn">➤</button>
+                </div>
+                <p class="disclaimer">Nova can make mistakes. Check important information.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
