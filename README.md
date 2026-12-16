@@ -105,3 +105,8 @@ http://127.0.0.1:8000
 ## 👨‍💻 Author
 
 Created as a personal AI development project.
+
+
+## 📸 Application Preview
+
+![Nova AI Chatbot](screenshots/nova-home.png)
